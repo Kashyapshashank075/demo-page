@@ -274,7 +274,7 @@
 
 @media (max-width: 900px) {
   .hero{
-    background-image: url('/public/assets/images/Gemini_Generated_Image_lni128lni128lni1.png');
+    background-image: url('/public/assets/images/ayushman.png');
   }
   .hero__inner {
     grid-template-columns: 1fr;
